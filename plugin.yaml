@@ -7,7 +7,7 @@ version: 1.6.0
 manifest_version: 2
 api_version: 1
 description: "18 warm, readable palettes for Hermes Desktop."
-author: Miguel Euraque (@mykeura)
+author: Miguel Euraque
 license: MIT
 homepage: https://github.com/mykeura/minimalist-themes-for-hermes
 tags: [desktop, themes, appearance]
