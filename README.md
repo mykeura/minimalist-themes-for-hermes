@@ -29,7 +29,7 @@ Hermes Desktop supports native per-profile theme assignment:
 2. Open Settings → Appearance → Theme
 3. Select a Minimalist palette
 
-The theme assignment persists per profile. The `default` profile controls the inheritance slot for profiles without explicit assignments.
+The theme assignment persists per profile. Profiles without an explicit assignment inherit the shared fallback, which is updated by the most recent theme change in any profile.
 
 ## Compatibility
 
@@ -39,18 +39,23 @@ Typography and terminal palettes are optional theme fields: a build that predate
 
 `desktop/plugin.js` is the Desktop entrypoint.
 
-## Install from GitHub
+## Install
 
-Every install resolves to this GitHub repository; the plugin has no other distribution channel. These commands install the published version, not uncommitted changes:
+The Hermes catalog pins a reviewed commit, which may lag behind the latest release. To install that revision, run
+
+```bash
+hermes plugins install minimalist-themes --no-enable
+```
+
+Alternatively, install the latest commit from the default GitHub branch.
 
 ```bash
 hermes plugins install mykeura/minimalist-themes-for-hermes --no-enable
-hermes plugins enable minimalist-themes
 ```
 
-Pin a release explicitly with `--ref <commit>` if you want a version you chose rather than the latest commit. Once the entry is merged into Hermes' plugin catalog you will also be able to install it by name.
+To pin a specific commit, append `--ref <sha>` to the install command. Hermes requires the full 40-character commit SHA and rejects tags and abbreviated SHAs.
 
-Enable the plugin in Hermes' plugin controls if it is not already enabled, then choose a palette in the native theme picker. Use **Reload desktop plugins** from the command palette if Desktop still shows an older version.
+Run `hermes plugins enable minimalist-themes`, then choose a palette in the native theme picker. Use **Reload desktop plugins** from the command palette if Desktop still shows an older version.
 
 ## CLI and TUI skins
 
@@ -63,9 +68,9 @@ hermes skin list                    # every skin, with * on the active one
 hermes skin use minimalist-mango    # change it
 ```
 
-The copy takes the skins that ship inside the installed plugin, so it is only as new as that install: `hermes plugins list` should show the version you expect (1.6.0 today) before you copy. A stale plugin means stale skins.
+Run `hermes plugins list` before copying to confirm that the installed version includes the skins you expect.
 
-Inside a running session `/skin minimalist-mango` does the same without restarting, and `/skin` on its own cycles through the list.
+Inside a running session `/skin minimalist-mango` changes the skin without restarting. `/skin` on its own shows the active skin and lists the available skins.
 
 Every skin is the palette name with `minimalist-` in front, so it cannot collide with a Hermes skin, or with the Desktop theme of the same name.
 

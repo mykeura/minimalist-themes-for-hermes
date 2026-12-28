@@ -1,6 +1,19 @@
 # Changelog
 
-All notable, versioned changes to Minimalist Themes for Hermes Desktop are documented here. Entries are grouped from the repository's Git history; the source commit is included for traceability.
+This changelog records notable changes to Minimalist Themes for Hermes Desktop. Some historical entries list their source commits.
+
+## [Unreleased]
+
+### Fixed
+
+- Desktop keeps a saved CLI skin accent when the matching Desktop variant is unavailable. Active profile buttons are again distinct from idle ones.
+- Improved contrast for selected ANSI white text and for CLI/TUI accents, warnings and dim text across all 18 palettes. Each skin now defines its own shell prompt color.
+
+### Changed
+
+- Scoped Desktop styles to the intended themes and controls, removed obsolete Capabilities rules and consolidated shared theme data.
+- Removed two unused demo GIFs and compressed the PNGs without changing their dimensions or pixels.
+- Retired the unused `VERSION` file. The release version is recorded in `plugin.yaml` and mirrored in the Desktop entrypoint and README.
 
 ## [1.6.0] — 2026-11-06
 
@@ -48,7 +61,7 @@ All notable, versioned changes to Minimalist Themes for Hermes Desktop are docum
 - One type system for all eighteen palettes: Figtree for the interface and Geist Mono for code and the terminal, embedded as latin-subset variable WOFF2 and declared once in a shared stylesheet. No network requests; the plugin still works offline.
 - Per-palette terminal ANSI colors for the Desktop terminal pane (foreground, cursor, selection and the sixteen ANSI entries), each validated against its own canvas.
 - CLI/TUI skin bridge: activating a `minimalist-*` skin also switches Desktop to that palette's full theme, typography and terminal colors included.
-- `LICENSES/` with the two SIL Open Font License texts, and `assets/fonts/` with the unmodified sources the plugin embeds.
+- `LICENSES/` with the two SIL Open Font License texts, and `assets/fonts/` with the latin-subset WOFF2 files embedded by the plugin.
 
 ### Changed
 
