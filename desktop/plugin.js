@@ -55,7 +55,7 @@ const THEMES = [
       blue: '#2D68A4',
       magenta: '#993399',
       cyan: '#25707E',
-      white: '#626466',
+      white: '#595B5D',
       brightBlack: '#3A3E41',
       brightRed: '#832E28',
       brightGreen: '#374E3D',
@@ -110,7 +110,7 @@ const THEMES = [
       blue: '#2F6499',
       magenta: '#993399',
       cyan: '#286875',
-      white: '#5C5F60',
+      white: '#535657',
       brightBlack: '#3A3E41',
       brightRed: '#71322F',
       brightGreen: '#38473F',
@@ -165,7 +165,7 @@ const THEMES = [
       blue: '#306193',
       magenta: '#993399',
       cyan: '#296672',
-      white: '#5A5C5E',
+      white: '#515355',
       brightBlack: '#3A3E41',
       brightRed: '#653533',
       brightGreen: '#39453F',
@@ -220,7 +220,7 @@ const THEMES = [
       blue: '#2C6BAA',
       magenta: '#993399',
       cyan: '#25707E',
-      white: '#646668',
+      white: '#5A5C5E',
       brightBlack: '#3A3E41',
       brightRed: '#892C26',
       brightGreen: '#36523C',
@@ -275,7 +275,7 @@ const THEMES = [
       blue: '#335476',
       magenta: '#78377A',
       cyan: '#305760',
-      white: '#4E5154',
+      white: '#434649',
       brightBlack: '#3A3E41',
       brightRed: '#7E2119',
       brightGreen: '#2C4531',
@@ -330,7 +330,7 @@ const THEMES = [
       blue: '#306193',
       magenta: '#993399',
       cyan: '#286875',
-      white: '#5B5E5F',
+      white: '#525556',
       brightBlack: '#3A3E41',
       brightRed: '#6B3331',
       brightGreen: '#38473F',
@@ -385,7 +385,7 @@ const THEMES = [
       blue: '#2C6EB0',
       magenta: '#993399',
       cyan: '#25707E',
-      white: '#686A6C',
+      white: '#5E6062',
       brightBlack: '#3A3E41',
       brightRed: '#8F2B24',
       brightGreen: '#36563B',
@@ -440,7 +440,7 @@ const THEMES = [
       blue: '#2D68A4',
       magenta: '#993399',
       cyan: '#25707E',
-      white: '#616465',
+      white: '#585B5C',
       brightBlack: '#3A3E41',
       brightRed: '#7D2F2A',
       brightGreen: '#374E3D',
@@ -495,7 +495,7 @@ const THEMES = [
       blue: '#2B70B6',
       magenta: '#993399',
       cyan: '#25707E',
-      white: '#6B6C6E',
+      white: '#626365',
       brightBlack: '#3A3E41',
       brightRed: '#962A22',
       brightGreen: '#355A3A',
@@ -550,7 +550,7 @@ const THEMES = [
       blue: '#2B70B6',
       magenta: '#993399',
       cyan: '#25707E',
-      white: '#6C6D6F',
+      white: '#626365',
       brightBlack: '#3A3E41',
       brightRed: '#9C2820',
       brightGreen: '#355A3A',
@@ -605,7 +605,7 @@ const THEMES = [
       blue: '#2C6EB0',
       magenta: '#993399',
       cyan: '#25707E',
-      white: '#66696A',
+      white: '#5C5F60',
       brightBlack: '#3A3E41',
       brightRed: '#8F2B24',
       brightGreen: '#36563B',
@@ -660,7 +660,7 @@ const THEMES = [
       blue: '#2B70B6',
       magenta: '#993399',
       cyan: '#25707E',
-      white: '#6F7172',
+      white: '#636566',
       brightBlack: '#3A3E41',
       brightRed: '#A2271E',
       brightGreen: '#346139',
@@ -715,7 +715,7 @@ const THEMES = [
       blue: '#2F6499',
       magenta: '#993399',
       cyan: '#286875',
-      white: '#5C5E60',
+      white: '#535557',
       brightBlack: '#3A3E41',
       brightRed: '#6B3331',
       brightGreen: '#38473F',
@@ -770,7 +770,7 @@ const THEMES = [
       blue: '#2B70B6',
       magenta: '#993399',
       cyan: '#25707E',
-      white: '#6A6C6D',
+      white: '#606263',
       brightBlack: '#3A3E41',
       brightRed: '#962A22',
       brightGreen: '#355A3A',
@@ -825,7 +825,7 @@ const THEMES = [
       blue: '#2B70B6',
       magenta: '#993399',
       cyan: '#25707E',
-      white: '#6A6B6D',
+      white: '#616264',
       brightBlack: '#3A3E41',
       brightRed: '#962A22',
       brightGreen: '#355A3A',
@@ -880,7 +880,7 @@ const THEMES = [
       blue: '#2C6EB0',
       magenta: '#993399',
       cyan: '#25707E',
-      white: '#66696A',
+      white: '#5C5F60',
       brightBlack: '#3A3E41',
       brightRed: '#8F2B24',
       brightGreen: '#36563B',
@@ -935,7 +935,7 @@ const THEMES = [
       blue: '#306193',
       magenta: '#993399',
       cyan: '#296672',
-      white: '#5A5D5E',
+      white: '#515455',
       brightBlack: '#3A3E41',
       brightRed: '#653533',
       brightGreen: '#39453F',
@@ -990,7 +990,7 @@ const THEMES = [
       blue: '#2B70B6',
       magenta: '#993399',
       cyan: '#25707E',
-      white: '#6A6C6D',
+      white: '#606263',
       brightBlack: '#3A3E41',
       brightRed: '#962A22',
       brightGreen: '#355A3A',
@@ -1007,8 +1007,9 @@ const THEME_NAMES = new Set(THEMES.map(t => t.name))
 const THEME_MATCH = name => `[data-hermes-theme="${name}"], [data-hermes-theme^="${name}-accent-"]`
 const THEME_SELECTOR = `:root:is(${THEMES.map(t => THEME_MATCH(t.name)).join(', ')})`
 
-// Per-theme ink for the profile-rail glyphs (painted at 85% element opacity),
-// validated against every deterministic profile hue.
+// Per-theme ink for profile-rail glyphs, validated against every deterministic
+// profile hue. The rail CSS keeps resting squares at 85% opacity and restores
+// full opacity for the active, hovered, focused, busy, and dragged states.
 const PROFILE_RAIL_GLYPHS = {
   'beetroot-juice': '#303336',
   'blackberry-juice': '#2C2F31',
@@ -1065,8 +1066,9 @@ ${PROFILE_RAIL_TOKENS_CSS}
 }
 
 ${THEME_SELECTOR} {
-  /* The profile rail paints its glyphs at 85% element opacity; this ink is
-     validated against every deterministic profile hue. */
+  /* Hermes marks named rail squares with cursor-grab and fleet squares with
+     opacity-55. Keep them slightly muted at rest while preserving full
+     opacity for active, hover/focus, pending, and drag states. */
   & :is(
     button.cursor-grab.touch-none[class~="rounded-[3px]"][class~="text-[0.5625rem]"][aria-pressed],
     button.opacity-55[class~="rounded-[3px]"][class~="text-[0.5625rem]"]
@@ -1074,6 +1076,10 @@ ${THEME_SELECTOR} {
     color: var(--minimalist-profile-rail-glyph) !important;
     opacity: 0.85 !important;
     filter: brightness(0.95);
+
+    &:is([aria-pressed="true"], [aria-busy="true"], :hover, :focus-visible, .cursor-grabbing, .opacity-100) {
+      opacity: 1 !important;
+    }
   }
 
   /* Kanban's root surface is the only one with both the semantic background
@@ -1149,14 +1155,12 @@ function followCliSkins(ctx) {
   const follow = () => {
     const active = root.dataset.hermesTheme ?? ''
     if (!active.startsWith(SKIN_PREFIX)) return
-    // A saved accent retint renames the skin to <id>-accent-<6hex>: prefer an
-    // existing retinted contributed theme to preserve the accent, otherwise
-    // fall back to the palette's base theme.
+    // requestTheme leaves the active skin untouched if the matching theme
+    // is unavailable. Falling back to the base would discard a saved accent.
     const candidate = active.slice(SKIN_PREFIX.length)
     const base = candidate.replace(/-accent-[0-9a-f]{6}$/, '')
     if (!THEME_NAMES.has(base)) return
-    if (candidate !== base && requestTheme(candidate)) return
-    requestTheme(base)
+    requestTheme(candidate)
   }
   const observer = new MutationObserver(follow)
   observer.observe(root, { attributes: true, attributeFilter: ['data-hermes-theme'] })
