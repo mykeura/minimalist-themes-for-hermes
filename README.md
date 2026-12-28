@@ -2,7 +2,7 @@
 
 Give Hermes Desktop a warmer, calmer look with 18 balanced palettes.
 
-**Version 1.6.0**
+**Version 1.6.1**
 
 ![Minimalist Themes for Hermes Desktop](images/hermes-cover.png)
 

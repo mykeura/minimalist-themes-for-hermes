@@ -1171,7 +1171,7 @@ function followCliSkins(ctx) {
 export default {
   id: ID,
   name: 'Minimalist Themes',
-  version: '1.6.0',
+  version: '1.6.1',
   description: 'Minimalist Themes by @mykeura — 18 warm, readable palettes for a cleaner Hermes Desktop.',
   register(ctx) {
     ctx.registerMany(THEMES.map(t => ({

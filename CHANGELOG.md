@@ -2,7 +2,7 @@
 
 This changelog records notable changes to Minimalist Themes for Hermes Desktop. Some historical entries list their source commits.
 
-## [Unreleased]
+## [1.6.1] — 2026-12-27
 
 ### Fixed
 
@@ -14,6 +14,7 @@ This changelog records notable changes to Minimalist Themes for Hermes Desktop. 
 - Scoped Desktop styles to the intended themes and controls, removed obsolete Capabilities rules and consolidated shared theme data.
 - Removed two unused demo GIFs and compressed the PNGs without changing their dimensions or pixels.
 - Retired the unused `VERSION` file. The release version is recorded in `plugin.yaml` and mirrored in the Desktop entrypoint and README.
+- Clarified catalog installation, commit pinning, profile inheritance and the behavior of `/skin`.
 
 ## [1.6.0] — 2026-11-06
 
